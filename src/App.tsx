@@ -6,11 +6,16 @@ import {
   Phone,
   Menu,
   Linkedin,
-  Users,
   Lightbulb,
   Rocket,
   ExternalLink,
   X,
+  Code2,
+  Layers,
+  Cloud,
+  Database,
+  TestTube2,
+  Brain,
 } from 'lucide-react';
 
 function App() {
@@ -51,7 +56,7 @@ function App() {
     }
   };
 
-  const summary = "Software Engineer with 3+ years of experience building Java full stack applications using Spring Boot, microservices architecture, and AWS cloud, delivering scalable, high-performance distributed systems. Engineered 10+ REST APIs and microservices, improving system throughput by 30% and enabling fault-tolerant event-driven communication using Kafka across production environments. Optimized backend performance and CI/CD pipelines using Docker, Kubernetes, and Jenkins, achieving 92% test coverage and reducing production defects by 25%.";
+  const summary = "Software Engineer with 3+ years of experience engineering backend systems, REST APIs, microservices, and event-driven platforms using Java, Spring Boot, Kafka, AWS, Docker, and Kubernetes. Developed 15+ REST APIs and Kafka workflows, improving backend throughput by 30%, reducing API response time by 30%, and strengthening distributed system performance. Deployed cloud-native services across AWS and Kubernetes environments, maintaining 99.9% availability while improving CI/CD reliability, database performance, and release quality.";
 
   const experience = [
     {
@@ -60,9 +65,10 @@ function App() {
       location: "Santa Clara, CA",
       dates: "Jun. 2025 - Present",
       highlights: [
-        "Architected a discovery service POC using Python, Flask, Streamlit, and Kafka, enabling real-time data exploration and reducing data retrieval time by 30%.",
-        "Translated technical requirements into scalable backend components using distributed systems principles, improving application performance and supporting 1K+ user interactions in prototype environments.",
-        "Developed responsive web interfaces using HTML, CSS, AJAX, jQuery, and AngularJS, increasing user engagement by 25% and improving UI responsiveness."
+        "Partnered with engineering and research teams to engineer an AI-enabled data discovery service prototype using Python, Flask, Streamlit, and Kafka, improving data access efficiency by 30% through real-time data exploration workflows.",
+        "Architected backend service components for AI-assisted querying, prompt-driven discovery, and event-based data processing across prototype environments.",
+        "Implemented Kafka-based event pipelines for asynchronous data processing, improving system responsiveness and supporting 1K+ prototype user interactions.",
+        "Integrated REST APIs and AI-assisted query workflows to support real-time prototype validation, prompt evaluation, and backend workflow testing."
       ]
     },
     {
@@ -71,25 +77,23 @@ function App() {
       location: "Santa Clara, CA",
       dates: "Jan. 2024 - Aug. 2024",
       highlights: [
-        "Architected 15+ REST APIs and Kafka event streams using Spring Boot 3, Java 21, and Kotlin, enabling scalable clinical workflows and improving backend processing throughput by 30%.",
-        "Collaborated with product, frontend, and backend teams to build a centralized backend platform supporting cross-product services, reducing service duplication by 25% and improving system modularity across healthcare applications.",
-        "Orchestrated containerized deployments using Docker and Kubernetes (EKS), improving system scalability and achieving 99.9% service availability in production environments.",
-        "Implemented database schema versioning and migrations using Liquibase, reducing deployment errors by 20% and ensuring consistent data integrity across environments.",
-        "Integrated automated testing and code quality tools (JUnit 5, Mockito, Pact.io), improving code reliability by 30% and accelerating regression testing cycles by 25%."
+        "Led backend implementation of 15+ REST APIs and Kafka event streams using Spring Boot 3, Java 21, and Kotlin, improving processing throughput by 30% across healthcare platform workflows.",
+        "Architected centralized backend services supporting cross-product healthcare applications, reducing service duplication by 25% and improving modularity across distributed platforms.",
+        "Deployed containerized services using Docker and Kubernetes on AWS EKS, maintaining 99.9% service availability across production environments.",
+        "Implemented Liquibase-based database schema versioning and migration workflows, reducing deployment errors by 20% and improving data consistency across environments.",
+        "Integrated automated testing frameworks including JUnit 5, Mockito, and Pact.io, improving code reliability by 30% and accelerating regression testing cycles by 25%."
       ]
     },
     {
-      company: "TrueAccord",
+      company: "Yahoo",
       role: "Software Developer",
-      location: "Lenexa, KS",
-      dates: "May. 2022 - Jun. 2023",
+      location: "California",
+      dates: "Apr. 2021 - Sep. 2023",
       highlights: [
-        "Led development of 10+ Java Spring Boot microservices within a distributed architecture, improving API response time by 30% and supporting high-volume production workloads.",
-        "Implemented event-driven communication using Apache Kafka, reducing inter-service latency by 25% and ensuring consistent message processing across microservices.",
-        "Partnered with product managers, QA engineers, and DevOps teams to deliver end-to-end feature development from requirements to production rollout, accelerating release cycles by 20% for medium-to-large scale functionalities.",
-        "Spearheaded database optimization across MongoDB and MySQL, improving data retrieval performance by 30% and strengthening data integrity in production systems.",
-        "Orchestrated AWS (EC2, ECS) deployments with Docker, achieving 99.9% system availability and enabling scalable infrastructure for microservices.",
-        "Built CI/CD pipelines using Jenkins and AWS CloudFormation, improving deployment frequency by 30% and reducing release rollback risk by 25% through automated testing and deployment."
+        "Engineered a scalable user feedback platform processing ~5K submissions per hour across web and mobile interfaces, improving feedback visibility, platform monitoring, and customer experience insights.",
+        "Developed full-stack capabilities for internal mobile tools, building front-end and back-end features in an Agile environment and improving customer experience workflows by ~60%.",
+        "Streamlined Android application deployment by migrating build workflows to cloud-based infrastructure, improving release speed, build security, and deployment efficiency.",
+        "Implemented event consumption triggers across source systems handling 2,500+ TPS input and optimized Datapath Query Language workflows, reducing scope access time by 50%+."
       ]
     }
   ];
@@ -134,49 +138,44 @@ function App() {
       ],
       conclusion: "The project highlights backend engineering depth in Java and search-oriented data structures.",
       link: ""
-    },
-    {
-      title: "Live Smart Web Application",
-      subtitle: "Responsive web application using AngularJS and MySQL",
-      category: "Web Application",
-      introduction: "Built a responsive web application using HTML5, CSS3, AngularJS, and MySQL, improving UI performance and user interaction.",
-      problem: "Users need a responsive interface backed by reliable persistence for smooth web interactions across common workflows.",
-      objective: "Develop a front-end and database-backed web application with improved performance and responsive interaction patterns.",
-      methodology: [
-        "Created responsive screens using HTML5, CSS3, and AngularJS.",
-        "Integrated MySQL for structured data storage.",
-        "Optimized interface behavior to improve responsiveness and usability."
-      ],
-      results: [
-        "Improved UI performance and user interaction.",
-        "Delivered a responsive application experience across screen sizes.",
-        "Connected front-end workflows with relational data persistence."
-      ],
-      conclusion: "The project demonstrates front-end implementation, database integration, and user-focused web application development.",
-      link: ""
     }
   ];
 
   const skillCategories = [
     {
-      icon: Target,
-      title: 'Programming',
-      skills: ['Java', 'Python', 'C', 'C++', 'C#', 'Swift', 'TypeScript', 'JavaScript']
+      icon: Code2,
+      title: 'Languages',
+      skills: ['Java', 'Python', 'SQL', 'TypeScript', 'JavaScript']
     },
     {
       icon: Rocket,
-      title: 'Backend',
-      skills: ['Spring Boot', 'Spring MVC', 'Spring', 'Hibernate', 'J2EE', 'JSP', 'Servlets', 'JDBC', 'Flask', 'ASP.NET']
+      title: 'Backend Systems',
+      skills: ['Spring Boot', 'Spring MVC', 'Hibernate', 'REST APIs', 'Microservices', 'Flask', 'J2EE']
     },
     {
-      icon: Users,
-      title: 'Frontend & Data',
-      skills: ['HTML5', 'CSS3', 'Angular', 'AngularJS', 'AJAX', 'jQuery', 'Streamlit', 'XML', 'SQL Server', 'MySQL', 'Oracle', 'PostgreSQL', 'MongoDB', 'Cassandra']
+      icon: Layers,
+      title: 'Distributed Systems',
+      skills: ['Apache Kafka', 'Event-Driven Architecture', 'Asynchronous Processing', 'Message Queues', 'Distributed Systems']
     },
     {
-      icon: Lightbulb,
-      title: 'Cloud & Engineering',
-      skills: ['AWS', 'Microsoft Azure', 'Docker', 'Kubernetes', 'Jenkins', 'CI/CD', 'Git', 'GitHub', 'REST APIs', 'Web Services', 'Microservices', 'Kafka', 'Distributed Systems', 'JUnit', 'Mockito', 'DBUnit', 'Unit Testing', 'Load Testing']
+      icon: Cloud,
+      title: 'Cloud & DevOps',
+      skills: ['AWS', 'AWS EKS', 'AWS EC2/ECS', 'Docker', 'Kubernetes', 'Jenkins', 'CI/CD', 'Git', 'GitHub']
+    },
+    {
+      icon: Database,
+      title: 'Databases',
+      skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'Oracle', 'SQL Server']
+    },
+    {
+      icon: TestTube2,
+      title: 'Testing',
+      skills: ['JUnit 5', 'Mockito', 'Pact.io', 'Unit Testing', 'Integration Testing', 'Regression Testing']
+    },
+    {
+      icon: Brain,
+      title: 'AI & LLM Applications',
+      skills: ['LLM Applications', 'Prompt Engineering', 'AI-Assisted Data Discovery', 'Agentic AI Workflows']
     }
   ];
 
@@ -307,7 +306,7 @@ function App() {
               TANYA JAIN
             </h1>
             <div className="text-lg text-brown mb-2 font-light tracking-widest">
-              Software Engineer | Java Full Stack | Spring Boot, AWS & Microservices
+              Software Engineer | Backend Systems | Java, Spring Boot, Kafka & AWS
             </div>
             <div className="text-sm uppercase tracking-[0.3em] text-brown/80 mb-1">
               NEWARK, CA, USA
@@ -358,7 +357,7 @@ function App() {
           <div className="text-center mb-20">
             <h2 className="text-5xl font-display text-black mb-8 tracking-wide">SUMMARY</h2>
             <p className="text-lg text-brown max-w-3xl mx-auto font-light">
-              Java full stack software engineer specializing in Spring Boot, microservices, AWS cloud, event-driven systems, and scalable backend platforms.
+              Backend-focused software engineer specializing in Java, Spring Boot, Kafka, AWS, and cloud-native distributed systems.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-10">
@@ -366,17 +365,17 @@ function App() {
               {
                 icon: Target,
                 title: 'Backend Engineering',
-                detail: 'Builds Java and Spring Boot services, REST APIs, microservices, and database-backed systems with attention to scalability and maintainability.'
+                detail: 'Builds Java and Spring Boot services, REST APIs, microservices, and event-driven platforms with attention to scalability and throughput.'
               },
               {
                 icon: Rocket,
                 title: 'Cloud Delivery',
-                detail: 'Delivers containerized deployments using Docker, Kubernetes, AWS, Jenkins, and CI/CD pipelines to improve release speed and production reliability.'
+                detail: 'Deploys cloud-native services using Docker, Kubernetes, and AWS, improving CI/CD reliability and maintaining 99.9% availability in production.'
               },
               {
                 icon: Lightbulb,
                 title: 'Distributed Systems',
-                detail: 'Designs event-driven communication with Kafka and optimizes system throughput, latency, and data integrity across production environments.'
+                detail: 'Designs Kafka-based event pipelines and asynchronous processing workflows, strengthening distributed system performance and data integrity.'
               }
             ].map((card, index) => (
               <div key={index} className="bg-cream p-8 rounded-sm shadow-sm border border-brown/10 text-center">
@@ -432,7 +431,7 @@ function App() {
             <h2 className="text-5xl font-display text-black mb-8 tracking-wide">PROJECTS</h2>
             <div className="w-16 h-0.5 bg-brown mx-auto mb-8"></div>
             <p className="text-lg text-brown max-w-2xl mx-auto font-light">
-              Java full stack, information retrieval, and responsive web application projects.
+              Java full stack and information retrieval projects showcasing backend and search engineering depth.
             </p>
           </div>
 
@@ -578,11 +577,12 @@ function App() {
             <h2 className="text-5xl font-display text-black mb-8 tracking-wide">SKILLS</h2>
             <div className="w-16 h-0.5 bg-brown mx-auto mb-8"></div>
             <p className="text-lg text-brown max-w-2xl mx-auto font-light">
-              Java full stack engineering, cloud delivery, microservices, testing, and distributed systems expertise.
+              Backend engineering, distributed systems, cloud delivery, testing, and AI-assisted workflow expertise.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+
             {skillCategories.map((category, index) => (
               <div key={index} className="text-center">
                 <div className="w-16 h-16 bg-black mx-auto mb-8 flex items-center justify-center">
@@ -688,7 +688,7 @@ function App() {
             <h2 className="text-5xl font-display mb-8 tracking-wide">CONTACT</h2>
             <div className="w-16 h-0.5 bg-brown mx-auto mb-8"></div>
             <p className="text-xl text-white/80 max-w-3xl mx-auto font-light">
-              Let's discuss Java full stack engineering, Spring Boot microservices, AWS cloud, or backend software opportunities.
+              Let's discuss backend systems, Kafka-driven microservices, AWS cloud, or distributed software opportunities.
             </p>
           </div>
 
@@ -729,7 +729,7 @@ function App() {
       <footer className="bg-brown text-white/80 py-8">
         <div className="max-w-6xl mx-auto px-6 text-center">
           <p className="font-light tracking-wide">
-            (c) 2026 Tanya Jain - Software Engineering & Java Full Stack.
+            (c) 2026 Tanya Jain - Backend Engineering & Distributed Systems.
           </p>
         </div>
       </footer>
